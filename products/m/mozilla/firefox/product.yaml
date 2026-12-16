@@ -1,0 +1,40 @@
+id: prod_mozilla-firefox
+name: Firefox
+website: https://www.firefox.com/en-US/
+description: Mozilla's free web browser for desktop and mobile devices.
+categories: [web-browsers]
+platforms: [Windows, macOS, Linux, Android, iOS]
+pricing: [Free]
+source_code: https://github.com/mozilla-firefox/firefox
+features:
+  - Tab groups
+  - Browser extensions
+verified: 2026-12-16
+sources:
+  - field: name
+    url: https://www.firefox.com/en-US/
+    verified: 2026-12-16
+  - field: website
+    url: https://www.firefox.com/en-US/
+    verified: 2026-12-16
+  - field: vendorName
+    url: https://www.firefox.com/en-US/more/faq/
+    verified: 2026-12-16
+  - field: short
+    url: https://www.firefox.com/en-US/more/faq/
+    verified: 2026-12-16
+  - field: description
+    url: https://www.firefox.com/en-US/
+    verified: 2026-12-16
+  - field: features
+    url: https://www.firefox.com/en-US/
+    verified: 2026-12-16
+  - field: platforms
+    url: https://www.firefox.com/en-US/more/faq/
+    verified: 2026-12-16
+  - field: model
+    url: https://www.firefox.com/en-US/more/faq/
+    verified: 2026-12-16
+  - field: repository
+    url: https://github.com/mozilla-firefox/firefox
+    verified: 2026-12-16
