@@ -1,0 +1,20 @@
+name: KeePassXC
+description: KeePassXC is an open-source password manager that stores passwords locally and can autofill logins on Windows, macOS, and Linux.
+website: https://keepassxc.org/
+id: prod_ff35289a-498d-449f-ad8e-a96250614529
+verified: 2026-12-16
+sources:
+  - field: name
+    url: https://keepassxc.org/
+    verified: 2026-12-16
+  - field: website
+    url: https://keepassxc.org/
+    verified: 2026-12-16
+  - field: short
+    url: https://keepassxc.org/
+    verified: 2026-12-16
+  - field: vendorName
+    url: https://keepassxc.org/
+    verified: 2026-12-16
+categories:
+  - password-managers
