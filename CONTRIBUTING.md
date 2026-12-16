@@ -12,7 +12,7 @@ Propose changes through a pull request or use the Add a product issue form.
 6. Every claim needs a source URL and ISO verification date. Use evidence field `short` for the summary, `description` for the readme, `vendorName` for a distinct vendor name, `model` for pricing, `repository` for source_code and `logoKey` for an R2 logo. Omit unsupported facts. See the [product schema](schema/product.schema.json) and [vendor schema](schema/vendor.schema.json).
 7. Open a pull request. The validation workflow checks your files and a reviewer checks the evidence.
 
-To use a form instead, open **Issues → New issue → Add a product**. A maintainer reviews the issue and prepares a draft PR. Never include credentials or personal contact details.
+To use a form instead, open **Issues → New issue → Add a product**. Keep the [Product] title prefix. The Product proposal workflow checks new submissions and opens a draft PR for human review. Maintainers can run it manually on main with the issue number for existing or corrected issues. Editing a form does not update an existing PR. Never include credentials or personal contact details.
 
 ## Listing policy
 
