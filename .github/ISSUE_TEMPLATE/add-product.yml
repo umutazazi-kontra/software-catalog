@@ -1,0 +1,67 @@
+name: Add a product
+description: Propose a software listing with evidence from an official source.
+title: "[Product] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: name
+      description: "Product name"
+    validations:
+      required: true
+  - type: input
+    id: vendorName
+    attributes:
+      label: vendorName
+      description: "Publisher or project name"
+    validations:
+      required: true
+  - type: input
+    id: vendor
+    attributes:
+      label: vendor
+      description: "Publisher slug"
+    validations:
+      required: true
+  - type: input
+    id: slug
+    attributes:
+      label: slug
+      description: "Unique product slug"
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: website
+      description: "Official HTTPS URL"
+    validations:
+      required: true
+  - type: input
+    id: categories
+    attributes:
+      label: categories
+      description: "One to three category slugs, comma separated"
+    validations:
+      required: true
+  - type: input
+    id: short
+    attributes:
+      label: short
+      description: "Neutral English summary, up to 300 characters"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: source
+      description: "Evidence URL supporting the name, website and summary"
+    validations:
+      required: true
+  - type: input
+    id: verified
+    attributes:
+      label: verified
+      description: "Date you verified the source in YYYY-MM-DD format"
+    validations:
+      required: true

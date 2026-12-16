@@ -1,0 +1,2471 @@
+facets:
+  platforms:
+    - Web
+    - Desktop
+    - Windows
+    - macOS
+    - Linux
+    - Mobile
+    - iOS
+    - Android
+    - Browser extension
+    - CLI
+    - Library
+    - Plugin
+  audience:
+    - Consumer
+    - Business
+    - Developer
+  deployment:
+    - Cloud
+    - Self-hosted
+    - On-premises
+  license:
+    - Open-source
+    - Proprietary
+    - Source-available
+  model:
+    - Free
+    - Free trial
+    - Paid
+    - Freemium
+    - Subscription pricing
+    - One-time purchase
+categories:
+  - id: cat_security
+    slug: security
+    name: Security
+    status: open
+    description: Explore Security software.
+    core:
+      - Security
+    topics:
+      - security
+    keywords:
+      - Security
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_endpoint_protection
+        slug: endpoint-protection
+        name: Endpoint protection and antivirus
+        status: auto
+        description: Explore Endpoint protection and antivirus software.
+        core:
+          - Endpoint protection and antivirus
+        topics:
+          - endpoint-protection
+        keywords:
+          - Endpoint protection and antivirus
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_network_security
+        slug: network-security
+        name: Network security and firewalls
+        status: auto
+        description: Explore Network security and firewalls software.
+        core:
+          - Network security and firewalls
+        topics:
+          - network-security
+        keywords:
+          - Network security and firewalls
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_identity_access
+        slug: identity-access
+        name: Identity and access management
+        status: auto
+        description: Explore Identity and access management software.
+        core:
+          - Identity and access management
+        topics:
+          - identity-access
+        keywords:
+          - Identity and access management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_password_managers
+        slug: password-managers
+        name: Password managers
+        status: auto
+        description: Explore Password managers software.
+        core:
+          - Password managers
+        topics:
+          - password-managers
+        keywords:
+          - Password managers
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_vulnerability_management
+        slug: vulnerability-management
+        name: Vulnerability scanning and management
+        status: auto
+        description: Explore Vulnerability scanning and management software.
+        core:
+          - Vulnerability scanning and management
+        topics:
+          - vulnerability-management
+        keywords:
+          - Vulnerability scanning and management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_application_security
+        slug: application-security
+        name: Application security
+        status: auto
+        description: Explore Application security software.
+        core:
+          - Application security
+        topics:
+          - application-security
+        keywords:
+          - Application security
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_siem
+        slug: siem
+        name: SIEM and security monitoring
+        status: auto
+        description: Explore SIEM and security monitoring software.
+        core:
+          - SIEM and security monitoring
+        topics:
+          - siem
+        keywords:
+          - SIEM and security monitoring
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_encryption
+        slug: encryption
+        name: Encryption
+        status: auto
+        description: Explore Encryption software.
+        core:
+          - Encryption
+        topics:
+          - encryption
+        keywords:
+          - Encryption
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_vpn
+        slug: vpn
+        name: VPN
+        status: auto
+        description: Explore VPN software.
+        core:
+          - VPN
+        topics:
+          - vpn
+        keywords:
+          - VPN
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_attack_surface_management
+        slug: attack-surface-management
+        name: Attack surface management
+        status: tag
+        description: Explore Attack surface management software.
+        core:
+          - Attack surface management
+        topics:
+          - attack-surface-management
+        keywords:
+          - Attack surface management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_email_security
+        slug: email-security
+        name: Email security
+        status: tag
+        description: Explore Email security software.
+        core:
+          - Email security
+        topics:
+          - email-security
+        keywords:
+          - Email security
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_security_awareness
+        slug: security-awareness
+        name: Security awareness training
+        status: tag
+        description: Explore Security awareness training software.
+        core:
+          - Security awareness training
+        topics:
+          - security-awareness
+        keywords:
+          - Security awareness training
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_it_infrastructure
+    slug: it-infrastructure
+    name: IT infrastructure and operations
+    status: open
+    description: Explore IT infrastructure and operations software.
+    core:
+      - IT infrastructure and operations
+    topics:
+      - it-infrastructure
+    keywords:
+      - IT infrastructure and operations
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_cloud_platforms
+        slug: cloud-platforms
+        name: Cloud platforms
+        status: auto
+        description: Explore Cloud platforms software.
+        core:
+          - Cloud platforms
+        topics:
+          - cloud-platforms
+        keywords:
+          - Cloud platforms
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_containers_orchestration
+        slug: containers-orchestration
+        name: Containers and orchestration
+        status: auto
+        description: Explore Containers and orchestration software.
+        core:
+          - Containers and orchestration
+        topics:
+          - containers-orchestration
+        keywords:
+          - Containers and orchestration
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_virtualization
+        slug: virtualization
+        name: Virtualization
+        status: auto
+        description: Explore Virtualization software.
+        core:
+          - Virtualization
+        topics:
+          - virtualization
+        keywords:
+          - Virtualization
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_monitoring_observability
+        slug: monitoring-observability
+        name: Monitoring and observability
+        status: auto
+        description: Explore Monitoring and observability software.
+        core:
+          - Monitoring and observability
+        topics:
+          - monitoring-observability
+        keywords:
+          - Monitoring and observability
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_backup_recovery
+        slug: backup-recovery
+        name: Backup and recovery
+        status: auto
+        description: Explore Backup and recovery software.
+        core:
+          - Backup and recovery
+        topics:
+          - backup-recovery
+        keywords:
+          - Backup and recovery
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_servers
+        slug: servers
+        name: Web, application and mail servers
+        status: auto
+        description: Explore Web, application and mail servers software.
+        core:
+          - Web, application and mail servers
+        topics:
+          - servers
+        keywords:
+          - Web, application and mail servers
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_remote_access
+        slug: remote-access
+        name: Remote desktop and remote access
+        status: auto
+        description: Explore Remote desktop and remote access software.
+        core:
+          - Remote desktop and remote access
+        topics:
+          - remote-access
+        keywords:
+          - Remote desktop and remote access
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_it_service_management
+        slug: it-service-management
+        name: IT service management
+        status: auto
+        description: Explore IT service management software.
+        core:
+          - IT service management
+        topics:
+          - it-service-management
+        keywords:
+          - IT service management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_network_management
+        slug: network-management
+        name: Network management
+        status: tag
+        description: Explore Network management software.
+        core:
+          - Network management
+        topics:
+          - network-management
+        keywords:
+          - Network management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_infrastructure_as_code
+        slug: infrastructure-as-code
+        name: Infrastructure as code
+        status: tag
+        description: Explore Infrastructure as code software.
+        core:
+          - Infrastructure as code
+        topics:
+          - infrastructure-as-code
+        keywords:
+          - Infrastructure as code
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_data_analytics
+    slug: data-analytics
+    name: Data and analytics
+    status: open
+    description: Explore Data and analytics software.
+    core:
+      - Data and analytics
+    topics:
+      - data-analytics
+    keywords:
+      - Data and analytics
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_databases
+        slug: databases
+        name: Databases
+        status: auto
+        description: Explore Databases software.
+        core:
+          - Databases
+        topics:
+          - databases
+        keywords:
+          - Databases
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_business_intelligence
+        slug: business-intelligence
+        name: Business intelligence and reporting
+        status: auto
+        description: Explore Business intelligence and reporting software.
+        core:
+          - Business intelligence and reporting
+        topics:
+          - business-intelligence
+        keywords:
+          - Business intelligence and reporting
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_statistics_data_science
+        slug: statistics-data-science
+        name: Statistics and data science
+        status: auto
+        description: Explore Statistics and data science software.
+        core:
+          - Statistics and data science
+        topics:
+          - statistics-data-science
+        keywords:
+          - Statistics and data science
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_gis
+        slug: gis
+        name: GIS and mapping
+        status: auto
+        description: Explore GIS and mapping software.
+        core:
+          - GIS and mapping
+        topics:
+          - gis
+        keywords:
+          - GIS and mapping
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_semantic_web
+        slug: semantic-web
+        name: Semantic web and knowledge graphs
+        status: auto
+        description: Explore Semantic web and knowledge graphs software.
+        core:
+          - Semantic web and knowledge graphs
+        topics:
+          - semantic-web
+        keywords:
+          - Semantic web and knowledge graphs
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_data_integration
+        slug: data-integration
+        name: Data integration
+        status: tag
+        description: Explore Data integration software.
+        core:
+          - Data integration
+        topics:
+          - data-integration
+        keywords:
+          - Data integration
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_enterprise_search
+        slug: enterprise-search
+        name: Enterprise search
+        status: tag
+        description: Explore Enterprise search software.
+        core:
+          - Enterprise search
+        topics:
+          - enterprise-search
+        keywords:
+          - Enterprise search
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_ai
+    slug: ai
+    name: AI and agents
+    status: open
+    description: Explore AI and agents software.
+    core:
+      - AI and agents
+    topics:
+      - ai
+    keywords:
+      - AI and agents
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_ai_assistants
+        slug: ai-assistants
+        name: AI assistants and chatbots
+        status: auto
+        description: Explore AI assistants and chatbots software.
+        core:
+          - AI assistants and chatbots
+        topics:
+          - ai-assistants
+        keywords:
+          - AI assistants and chatbots
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_ai_models
+        slug: ai-models
+        name: AI models
+        status: auto
+        description: Explore AI models software.
+        core:
+          - AI models
+        topics:
+          - ai-models
+        keywords:
+          - AI models
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_ml_platforms
+        slug: ml-platforms
+        name: Machine learning platforms and libraries
+        status: auto
+        description: Explore Machine learning platforms and libraries software.
+        core:
+          - Machine learning platforms and libraries
+        topics:
+          - ml-platforms
+        keywords:
+          - Machine learning platforms and libraries
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_mcp_servers
+        slug: mcp-servers
+        name: MCP servers and agent tools
+        status: auto
+        description: Explore MCP servers and agent tools software.
+        core:
+          - MCP servers and agent tools
+        topics:
+          - mcp-servers
+        keywords:
+          - MCP servers and agent tools
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_ai_coding
+        slug: ai-coding
+        name: AI coding assistants
+        status: auto
+        description: Explore AI coding assistants software.
+        core:
+          - AI coding assistants
+        topics:
+          - ai-coding
+        keywords:
+          - AI coding assistants
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_ai_media_generation
+        slug: ai-media-generation
+        name: AI image, video and audio generation
+        status: auto
+        description: Explore AI image, video and audio generation software.
+        core:
+          - AI image, video and audio generation
+        topics:
+          - ai-media-generation
+        keywords:
+          - AI image, video and audio generation
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_speech_translation
+        slug: speech-translation
+        name: Speech recognition, speech synthesis and translation
+        status: auto
+        description: Explore Speech recognition, speech synthesis and translation software.
+        core:
+          - Speech recognition, speech synthesis and translation
+        topics:
+          - speech-translation
+        keywords:
+          - Speech recognition, speech synthesis and translation
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_sales_marketing
+    slug: sales-marketing
+    name: Sales and marketing
+    status: open
+    description: Explore Sales and marketing software.
+    core:
+      - Sales and marketing
+    topics:
+      - sales-marketing
+    keywords:
+      - Sales and marketing
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_crm
+        slug: crm
+        name: Customer relationship management (CRM)
+        status: auto
+        description: Explore Customer relationship management (CRM) software.
+        core:
+          - Customer relationship management (CRM)
+        topics:
+          - crm
+        keywords:
+          - Customer relationship management (CRM)
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_email_marketing
+        slug: email-marketing
+        name: Email marketing
+        status: auto
+        description: Explore Email marketing software.
+        core:
+          - Email marketing
+        topics:
+          - email-marketing
+        keywords:
+          - Email marketing
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_seo
+        slug: seo
+        name: SEO tools
+        status: auto
+        description: Explore SEO tools software.
+        core:
+          - SEO tools
+        topics:
+          - seo
+        keywords:
+          - SEO tools
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_social_media_management
+        slug: social-media-management
+        name: Social media management
+        status: auto
+        description: Explore Social media management software.
+        core:
+          - Social media management
+        topics:
+          - social-media-management
+        keywords:
+          - Social media management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_web_analytics
+        slug: web-analytics
+        name: Web analytics
+        status: auto
+        description: Explore Web analytics software.
+        core:
+          - Web analytics
+        topics:
+          - web-analytics
+        keywords:
+          - Web analytics
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_cms_website_builders
+        slug: cms-website-builders
+        name: Website builders and CMS
+        status: auto
+        description: Explore Website builders and CMS software.
+        core:
+          - Website builders and CMS
+        topics:
+          - cms-website-builders
+        keywords:
+          - Website builders and CMS
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_marketing_automation
+        slug: marketing-automation
+        name: Marketing automation
+        status: tag
+        description: Explore Marketing automation software.
+        core:
+          - Marketing automation
+        topics:
+          - marketing-automation
+        keywords:
+          - Marketing automation
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_advertising
+        slug: advertising
+        name: Advertising
+        status: tag
+        description: Explore Advertising software.
+        core:
+          - Advertising
+        topics:
+          - advertising
+        keywords:
+          - Advertising
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_event_management
+        slug: event-management
+        name: Event management
+        status: tag
+        description: Explore Event management software.
+        core:
+          - Event management
+        topics:
+          - event-management
+        keywords:
+          - Event management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_customer_service
+    slug: customer-service
+    name: Customer service
+    status: open
+    description: Explore Customer service software.
+    core:
+      - Customer service
+    topics:
+      - customer-service
+    keywords:
+      - Customer service
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_help_desk
+        slug: help-desk
+        name: Help desk and ticketing
+        status: auto
+        description: Explore Help desk and ticketing software.
+        core:
+          - Help desk and ticketing
+        topics:
+          - help-desk
+        keywords:
+          - Help desk and ticketing
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_live_chat
+        slug: live-chat
+        name: Live chat
+        status: auto
+        description: Explore Live chat software.
+        core:
+          - Live chat
+        topics:
+          - live-chat
+        keywords:
+          - Live chat
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_contact_center
+        slug: contact-center
+        name: Contact center and cloud telephony
+        status: auto
+        description: Explore Contact center and cloud telephony software.
+        core:
+          - Contact center and cloud telephony
+        topics:
+          - contact-center
+        keywords:
+          - Contact center and cloud telephony
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_knowledge_base
+        slug: knowledge-base
+        name: Knowledge base
+        status: tag
+        description: Explore Knowledge base software.
+        core:
+          - Knowledge base
+        topics:
+          - knowledge-base
+        keywords:
+          - Knowledge base
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_customer_feedback
+        slug: customer-feedback
+        name: Customer feedback
+        status: tag
+        description: Explore Customer feedback software.
+        core:
+          - Customer feedback
+        topics:
+          - customer-feedback
+        keywords:
+          - Customer feedback
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_finance_accounting
+    slug: finance-accounting
+    name: Finance and accounting
+    status: open
+    description: Explore Finance and accounting software.
+    core:
+      - Finance and accounting
+    topics:
+      - finance-accounting
+    keywords:
+      - Finance and accounting
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_accounting
+        slug: accounting
+        name: Accounting
+        status: auto
+        description: Explore Accounting software.
+        core:
+          - Accounting
+        topics:
+          - accounting
+        keywords:
+          - Accounting
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_invoicing
+        slug: invoicing
+        name: Invoicing and e- invoicing
+        status: auto
+        description: Explore Invoicing and e- invoicing software.
+        core:
+          - Invoicing and e- invoicing
+        topics:
+          - invoicing
+        keywords:
+          - Invoicing and e- invoicing
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_payments
+        slug: payments
+        name: Payment processing
+        status: auto
+        description: Explore Payment processing software.
+        core:
+          - Payment processing
+        topics:
+          - payments
+        keywords:
+          - Payment processing
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_trading_platforms
+        slug: trading-platforms
+        name: Trading platforms
+        status: auto
+        description: Explore Trading platforms software.
+        core:
+          - Trading platforms
+        topics:
+          - trading-platforms
+        keywords:
+          - Trading platforms
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_expense_management
+        slug: expense-management
+        name: Expense management
+        status: tag
+        description: Explore Expense management software.
+        core:
+          - Expense management
+        topics:
+          - expense-management
+        keywords:
+          - Expense management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_fundraising
+        slug: fundraising
+        name: Fundraising
+        status: tag
+        description: Explore Fundraising software.
+        core:
+          - Fundraising
+        topics:
+          - fundraising
+        keywords:
+          - Fundraising
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_hr
+    slug: hr
+    name: Human resources
+    status: open
+    description: Explore Human resources software.
+    core:
+      - Human resources
+    topics:
+      - hr
+    keywords:
+      - Human resources
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_hr_management
+        slug: hr-management
+        name: HR management
+        status: auto
+        description: Explore HR management software.
+        core:
+          - HR management
+        topics:
+          - hr-management
+        keywords:
+          - HR management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_payroll
+        slug: payroll
+        name: Payroll
+        status: auto
+        description: Explore Payroll software.
+        core:
+          - Payroll
+        topics:
+          - payroll
+        keywords:
+          - Payroll
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_recruiting
+        slug: recruiting
+        name: Recruiting and applicant tracking
+        status: auto
+        description: Explore Recruiting and applicant tracking software.
+        core:
+          - Recruiting and applicant tracking
+        topics:
+          - recruiting
+        keywords:
+          - Recruiting and applicant tracking
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_time_tracking
+        slug: time-tracking
+        name: Time tracking and attendance
+        status: auto
+        description: Explore Time tracking and attendance software.
+        core:
+          - Time tracking and attendance
+        topics:
+          - time-tracking
+        keywords:
+          - Time tracking and attendance
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_performance_engagement
+        slug: performance-engagement
+        name: Performance and engagement
+        status: tag
+        description: Explore Performance and engagement software.
+        core:
+          - Performance and engagement
+        topics:
+          - performance-engagement
+        keywords:
+          - Performance and engagement
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_ecommerce
+    slug: ecommerce
+    name: E-commerce
+    status: open
+    description: Explore E-commerce software.
+    core:
+      - E-commerce
+    topics:
+      - ecommerce
+    keywords:
+      - E-commerce
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_ecommerce_platforms
+        slug: ecommerce-platforms
+        name: E-commerce platforms
+        status: auto
+        description: Explore E-commerce platforms software.
+        core:
+          - E-commerce platforms
+        topics:
+          - ecommerce-platforms
+        keywords:
+          - E-commerce platforms
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_pos
+        slug: pos
+        name: Point of sale
+        status: auto
+        description: Explore Point of sale software.
+        core:
+          - Point of sale
+        topics:
+          - pos
+        keywords:
+          - Point of sale
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_marketplace_integration
+        slug: marketplace-integration
+        name: Marketplace integration
+        status: tag
+        description: Explore Marketplace integration software.
+        core:
+          - Marketplace integration
+        topics:
+          - marketplace-integration
+        keywords:
+          - Marketplace integration
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_subscription_billing
+        slug: subscription-billing
+        name: Subscription billing
+        status: tag
+        description: Explore Subscription billing software.
+        core:
+          - Subscription billing
+        topics:
+          - subscription-billing
+        keywords:
+          - Subscription billing
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_operations_erp
+    slug: operations-erp
+    name: Operations and ERP
+    status: open
+    description: Explore Operations and ERP software.
+    core:
+      - Operations and ERP
+    topics:
+      - operations-erp
+    keywords:
+      - Operations and ERP
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_erp
+        slug: erp
+        name: Enterprise resource planning (ERP)
+        status: auto
+        description: Explore Enterprise resource planning (ERP) software.
+        core:
+          - Enterprise resource planning (ERP)
+        topics:
+          - erp
+        keywords:
+          - Enterprise resource planning (ERP)
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_inventory_warehouse
+        slug: inventory-warehouse
+        name: Inventory and warehouse management
+        status: tag
+        description: Explore Inventory and warehouse management software.
+        core:
+          - Inventory and warehouse management
+        topics:
+          - inventory-warehouse
+        keywords:
+          - Inventory and warehouse management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_supply_chain_logistics
+        slug: supply-chain-logistics
+        name: Supply chain and logistics
+        status: tag
+        description: Explore Supply chain and logistics software.
+        core:
+          - Supply chain and logistics
+        topics:
+          - supply-chain-logistics
+        keywords:
+          - Supply chain and logistics
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_manufacturing
+        slug: manufacturing
+        name: Manufacturing and CAM
+        status: tag
+        description: Explore Manufacturing and CAM software.
+        core:
+          - Manufacturing and CAM
+        topics:
+          - manufacturing
+        keywords:
+          - Manufacturing and CAM
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_field_service
+        slug: field-service
+        name: Field service management
+        status: tag
+        description: Explore Field service management software.
+        core:
+          - Field service management
+        topics:
+          - field-service
+        keywords:
+          - Field service management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_fleet_management
+        slug: fleet-management
+        name: Fleet management
+        status: tag
+        description: Explore Fleet management software.
+        core:
+          - Fleet management
+        topics:
+          - fleet-management
+        keywords:
+          - Fleet management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_industry
+    slug: industry
+    name: Industry-specific software
+    status: open
+    description: Explore Industry-specific software software.
+    core:
+      - Industry-specific software
+    topics:
+      - industry
+    keywords:
+      - Industry-specific software
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_healthcare
+        slug: healthcare
+        name: Healthcare
+        status: auto
+        description: Explore Healthcare software.
+        core:
+          - Healthcare
+        topics:
+          - healthcare
+        keywords:
+          - Healthcare
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_libraries_archives
+        slug: libraries-archives
+        name: Libraries, archives and museums
+        status: auto
+        description: Explore Libraries, archives and museums software.
+        core:
+          - Libraries, archives and museums
+        topics:
+          - libraries-archives
+        keywords:
+          - Libraries, archives and museums
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_government
+        slug: government
+        name: Government and municipalities
+        status: auto
+        description: Explore Government and municipalities software.
+        core:
+          - Government and municipalities
+        topics:
+          - government
+        keywords:
+          - Government and municipalities
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_legal
+        slug: legal
+        name: Legal
+        status: tag
+        description: Explore Legal software.
+        core:
+          - Legal
+        topics:
+          - legal
+        keywords:
+          - Legal
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_construction
+        slug: construction
+        name: Construction
+        status: tag
+        description: Explore Construction software.
+        core:
+          - Construction
+        topics:
+          - construction
+        keywords:
+          - Construction
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_real_estate
+        slug: real-estate
+        name: Real estate and property management
+        status: tag
+        description: Explore Real estate and property management software.
+        core:
+          - Real estate and property management
+        topics:
+          - real-estate
+        keywords:
+          - Real estate and property management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_hospitality
+        slug: hospitality
+        name: Hospitality and restaurants
+        status: tag
+        description: Explore Hospitality and restaurants software.
+        core:
+          - Hospitality and restaurants
+        topics:
+          - hospitality
+        keywords:
+          - Hospitality and restaurants
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_design_media
+    slug: design-media
+    name: Design and media
+    status: open
+    description: Explore Design and media software.
+    core:
+      - Design and media
+    topics:
+      - design-media
+    keywords:
+      - Design and media
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_graphic_design
+        slug: graphic-design
+        name: Graphic design and image editing
+        status: auto
+        description: Explore Graphic design and image editing software.
+        core:
+          - Graphic design and image editing
+        topics:
+          - graphic-design
+        keywords:
+          - Graphic design and image editing
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_ui_ux_design
+        slug: ui-ux-design
+        name: UI/UX design and prototyping
+        status: auto
+        description: Explore UI/UX design and prototyping software.
+        core:
+          - UI/UX design and prototyping
+        topics:
+          - ui-ux-design
+        keywords:
+          - UI/UX design and prototyping
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_video_editing
+        slug: video-editing
+        name: Video editing and animation
+        status: auto
+        description: Explore Video editing and animation software.
+        core:
+          - Video editing and animation
+        topics:
+          - video-editing
+        keywords:
+          - Video editing and animation
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_audio_music
+        slug: audio-music
+        name: Audio and music
+        status: auto
+        description: Explore Audio and music software.
+        core:
+          - Audio and music
+        topics:
+          - audio-music
+        keywords:
+          - Audio and music
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_3d_cad
+        slug: 3d-cad
+        name: 3D modeling and CAD
+        status: auto
+        description: Explore 3D modeling and CAD software.
+        core:
+          - 3D modeling and CAD
+        topics:
+          - 3d-cad
+        keywords:
+          - 3D modeling and CAD
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_media_players
+        slug: media-players
+        name: Media players and servers
+        status: auto
+        description: Explore Media players and servers software.
+        core:
+          - Media players and servers
+        topics:
+          - media-players
+        keywords:
+          - Media players and servers
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_photo_management
+        slug: photo-management
+        name: Photo management and viewers
+        status: auto
+        description: Explore Photo management and viewers software.
+        core:
+          - Photo management and viewers
+        topics:
+          - photo-management
+        keywords:
+          - Photo management and viewers
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_diagramming
+        slug: diagramming
+        name: Diagramming
+        status: auto
+        description: Explore Diagramming software.
+        core:
+          - Diagramming
+        topics:
+          - diagramming
+        keywords:
+          - Diagramming
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_desktop_publishing
+        slug: desktop-publishing
+        name: Desktop publishing and screenwriting
+        status: auto
+        description: Explore Desktop publishing and screenwriting software.
+        core:
+          - Desktop publishing and screenwriting
+        topics:
+          - desktop-publishing
+        keywords:
+          - Desktop publishing and screenwriting
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_streaming_recording
+        slug: streaming-recording
+        name: Streaming and screen recording
+        status: tag
+        description: Explore Streaming and screen recording software.
+        core:
+          - Streaming and screen recording
+        topics:
+          - streaming-recording
+        keywords:
+          - Streaming and screen recording
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_education_science
+    slug: education-science
+    name: Education and science
+    status: open
+    description: Explore Education and science software.
+    core:
+      - Education and science
+    topics:
+      - education-science
+    keywords:
+      - Education and science
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_lms
+        slug: lms
+        name: Learning management systems
+        status: auto
+        description: Explore Learning management systems software.
+        core:
+          - Learning management systems
+        topics:
+          - lms
+        keywords:
+          - Learning management systems
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_educational_software
+        slug: educational-software
+        name: Educational software
+        status: auto
+        description: Explore Educational software software.
+        core:
+          - Educational software
+        topics:
+          - educational-software
+        keywords:
+          - Educational software
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_language_learning
+        slug: language-learning
+        name: Language learning
+        status: auto
+        description: Explore Language learning software.
+        core:
+          - Language learning
+        topics:
+          - language-learning
+        keywords:
+          - Language learning
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_math_computing
+        slug: math-computing
+        name: Mathematics and scientific computing
+        status: auto
+        description: Explore Mathematics and scientific computing software.
+        core:
+          - Mathematics and scientific computing
+        topics:
+          - math-computing
+        keywords:
+          - Mathematics and scientific computing
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_science_research
+        slug: science-research
+        name: Science and research software
+        status: auto
+        description: Explore Science and research software software.
+        core:
+          - Science and research software
+        topics:
+          - science-research
+        keywords:
+          - Science and research software
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_reference_management
+        slug: reference-management
+        name: Reference management
+        status: auto
+        description: Explore Reference management software.
+        core:
+          - Reference management
+        topics:
+          - reference-management
+        keywords:
+          - Reference management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_school_management
+        slug: school-management
+        name: School management
+        status: tag
+        description: Explore School management software.
+        core:
+          - School management
+        topics:
+          - school-management
+        keywords:
+          - School management
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_system_tools
+    slug: system-tools
+    name: Operating systems and system tools
+    status: open
+    description: Explore Operating systems and system tools software.
+    core:
+      - Operating systems and system tools
+    topics:
+      - system-tools
+    keywords:
+      - Operating systems and system tools
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_operating_systems
+        slug: operating-systems
+        name: Operating systems
+        status: auto
+        description: Explore Operating systems software.
+        core:
+          - Operating systems
+        topics:
+          - operating-systems
+        keywords:
+          - Operating systems
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_web_browsers
+        slug: web-browsers
+        name: Web browsers
+        status: auto
+        wikidata:
+          - Q6368
+        description: Explore Web browsers software.
+        core:
+          - Web browsers
+        topics:
+          - web-browsers
+        keywords:
+          - Web browsers
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_file_tools
+        slug: file-tools
+        name: File management, compression and conversion
+        status: auto
+        description: Explore File management, compression and conversion software.
+        core:
+          - File management, compression and conversion
+        topics:
+          - file-tools
+        keywords:
+          - File management, compression and conversion
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_downloads_file_sharing
+        slug: downloads-file-sharing
+        name: Downloads and file sharing
+        status: auto
+        description: Explore Downloads and file sharing software.
+        core:
+          - Downloads and file sharing
+        topics:
+          - downloads-file-sharing
+        keywords:
+          - Downloads and file sharing
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_terminals_shells
+        slug: terminals-shells
+        name: Terminals and shells
+        status: auto
+        description: Explore Terminals and shells software.
+        core:
+          - Terminals and shells
+        topics:
+          - terminals-shells
+        keywords:
+          - Terminals and shells
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_desktop_environments
+        slug: desktop-environments
+        name: Desktop environments and window managers
+        status: auto
+        description: Explore Desktop environments and window managers software.
+        core:
+          - Desktop environments and window managers
+        topics:
+          - desktop-environments
+        keywords:
+          - Desktop environments and window managers
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_system_maintenance
+        slug: system-maintenance
+        name: System maintenance utilities
+        status: auto
+        description: Explore System maintenance utilities software.
+        core:
+          - System maintenance utilities
+        topics:
+          - system-maintenance
+        keywords:
+          - System maintenance utilities
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_emulators
+        slug: emulators
+        name: Emulators
+        status: auto
+        description: Explore Emulators software.
+        core:
+          - Emulators
+        topics:
+          - emulators
+        keywords:
+          - Emulators
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_firmware
+        slug: firmware
+        name: Firmware
+        status: auto
+        description: Explore Firmware software.
+        core:
+          - Firmware
+        topics:
+          - firmware
+        keywords:
+          - Firmware
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_drivers
+        slug: drivers
+        name: Drivers
+        status: tag
+        description: Explore Drivers software.
+        core:
+          - Drivers
+        topics:
+          - drivers
+        keywords:
+          - Drivers
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_input_methods
+        slug: input-methods
+        name: Input methods and keyboards
+        status: tag
+        description: Explore Input methods and keyboards software.
+        core:
+          - Input methods and keyboards
+        topics:
+          - input-methods
+        keywords:
+          - Input methods and keyboards
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_personal
+    slug: personal
+    name: Personal and lifestyle
+    status: open
+    description: Explore Personal and lifestyle software.
+    core:
+      - Personal and lifestyle
+    topics:
+      - personal
+    keywords:
+      - Personal and lifestyle
+    aliases: []
+    include: []
+    exclude: []
+    related: []
+    children:
+      - id: cat_personal_finance
+        slug: personal-finance
+        name: Personal finance and budgeting
+        status: auto
+        description: Explore Personal finance and budgeting software.
+        core:
+          - Personal finance and budgeting
+        topics:
+          - personal-finance
+        keywords:
+          - Personal finance and budgeting
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_health_fitness
+        slug: health-fitness
+        name: Health and fitness
+        status: auto
+        description: Explore Health and fitness software.
+        core:
+          - Health and fitness
+        topics:
+          - health-fitness
+        keywords:
+          - Health and fitness
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_travel_navigation
+        slug: travel-navigation
+        name: Travel, transport and maps
+        status: auto
+        description: Explore Travel, transport and maps software.
+        core:
+          - Travel, transport and maps
+        topics:
+          - travel-navigation
+        keywords:
+          - Travel, transport and maps
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_social_networking
+        slug: social-networking
+        name: Social networks
+        status: auto
+        description: Explore Social networks software.
+        core:
+          - Social networks
+        topics:
+          - social-networking
+        keywords:
+          - Social networks
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_reading_news
+        slug: reading-news
+        name: Reading, e-books and news
+        status: auto
+        description: Explore Reading, e-books and news software.
+        core:
+          - Reading, e-books and news
+        topics:
+          - reading-news
+        keywords:
+          - Reading, e-books and news
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_hobbies
+        slug: hobbies
+        name: Hobbies
+        status: auto
+        description: Explore Hobbies software.
+        core:
+          - Hobbies
+        topics:
+          - hobbies
+        keywords:
+          - Hobbies
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_smart_home
+        slug: smart-home
+        name: Smart home
+        status: tag
+        description: Explore Smart home software.
+        core:
+          - Smart home
+        topics:
+          - smart-home
+        keywords:
+          - Smart home
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+  - id: cat_productivity
+    slug: productivity
+    name: Productivity
+    status: open
+    description: Organize work and keep information accessible.
+    core:
+      - Tasks
+      - Notes
+    topics:
+      - productivity
+    keywords:
+      - productivity software
+      - open source productivity
+    aliases:
+      - Productivity tools
+    include:
+      - manage work
+    exclude:
+      - video games
+    related: []
+    children:
+      - id: cat_office_suites
+        slug: office-suites
+        name: Office suites
+        status: auto
+        description: Explore Office suites software.
+        core:
+          - Office suites
+        topics:
+          - office-suites
+        keywords:
+          - Office suites
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_team_messaging
+        slug: team-messaging
+        name: Team and instant messaging
+        status: auto
+        description: Explore Team and instant messaging software.
+        core:
+          - Team and instant messaging
+        topics:
+          - team-messaging
+        keywords:
+          - Team and instant messaging
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_video_conferencing
+        slug: video-conferencing
+        name: Video conferencing and webinars
+        status: auto
+        description: Explore Video conferencing and webinars software.
+        core:
+          - Video conferencing and webinars
+        topics:
+          - video-conferencing
+        keywords:
+          - Video conferencing and webinars
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_email_clients
+        slug: email-clients
+        name: Email clients and webmail
+        status: auto
+        description: Explore Email clients and webmail software.
+        core:
+          - Email clients and webmail
+        topics:
+          - email-clients
+        keywords:
+          - Email clients and webmail
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_document_management
+        slug: document-management
+        name: Document management and e-signature
+        status: auto
+        description: Explore Document management and e-signature software.
+        core:
+          - Document management and e-signature
+        topics:
+          - document-management
+        keywords:
+          - Document management and e-signature
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_forms_surveys
+        slug: forms-surveys
+        name: Forms and surveys
+        status: auto
+        description: Explore Forms and surveys software.
+        core:
+          - Forms and surveys
+        topics:
+          - forms-surveys
+        keywords:
+          - Forms and surveys
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_forums_communities
+        slug: forums-communities
+        name: Forums and communities
+        status: auto
+        description: Explore Forums and communities software.
+        core:
+          - Forums and communities
+        topics:
+          - forums-communities
+        keywords:
+          - Forums and communities
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_calendar_scheduling
+        slug: calendar-scheduling
+        name: Calendar and scheduling
+        status: tag
+        description: Explore Calendar and scheduling software.
+        core:
+          - Calendar and scheduling
+        topics:
+          - calendar-scheduling
+        keywords:
+          - Calendar and scheduling
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_note_taking
+        slug: note-taking
+        name: Note Taking
+        status: open
+        description: Capture and organize notes and ideas.
+        core:
+          - Notes
+          - Tags
+          - Markdown
+        topics:
+          - note-taking
+          - notes
+        keywords:
+          - note taking software
+          - open source note taking
+        aliases:
+          - Note-taking
+          - Knowledge base
+        include:
+          - take notes
+        exclude:
+          - task timers
+        related:
+          - cat_project_management
+      - id: cat_project_management
+        slug: project-management
+        name: Project Management
+        status: open
+        wikidata:
+          - Q167035
+        description: Plan projects, assign tasks and track delivery.
+        core:
+          - Projects
+          - Boards
+          - Tasks
+        topics:
+          - project-management
+          - task-management
+        keywords:
+          - project management software
+          - open source project management
+        aliases:
+          - Task management
+          - Issue tracking
+        include:
+          - track progress
+        exclude:
+          - personal journals
+        related:
+          - cat_note_taking
+  - id: cat_development
+    slug: development
+    name: Development
+    status: open
+    description: Build, edit and test software.
+    core:
+      - Code
+      - Debugging
+    topics:
+      - developer-tools
+    keywords:
+      - development software
+      - open source development
+    aliases:
+      - Developer tools
+    include:
+      - software development
+    exclude:
+      - business analytics
+    related: []
+    children:
+      - id: cat_version_control
+        slug: version-control
+        name: Version control and code hosting
+        status: auto
+        description: Explore Version control and code hosting software.
+        core:
+          - Version control and code hosting
+        topics:
+          - version-control
+        keywords:
+          - Version control and code hosting
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_ci_cd
+        slug: ci-cd
+        name: Continuous integration and delivery
+        status: auto
+        description: Explore Continuous integration and delivery software.
+        core:
+          - Continuous integration and delivery
+        topics:
+          - ci-cd
+        keywords:
+          - Continuous integration and delivery
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_testing
+        slug: testing
+        name: Testing tools
+        status: auto
+        description: Explore Testing tools software.
+        core:
+          - Testing tools
+        topics:
+          - testing
+        keywords:
+          - Testing tools
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_libraries_frameworks
+        slug: libraries-frameworks
+        name: Libraries and frameworks
+        status: auto
+        description: Explore Libraries and frameworks software.
+        core:
+          - Libraries and frameworks
+        topics:
+          - libraries-frameworks
+        keywords:
+          - Libraries and frameworks
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_languages_runtimes
+        slug: languages-runtimes
+        name: Languages, compilers and runtimes
+        status: auto
+        description: Explore Languages, compilers and runtimes software.
+        core:
+          - Languages, compilers and runtimes
+        topics:
+          - languages-runtimes
+        keywords:
+          - Languages, compilers and runtimes
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_package_managers
+        slug: package-managers
+        name: Package managers
+        status: auto
+        description: Explore Package managers software.
+        core:
+          - Package managers
+        topics:
+          - package-managers
+        keywords:
+          - Package managers
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_game_engines
+        slug: game-engines
+        name: Game engines
+        status: auto
+        description: Explore Game engines software.
+        core:
+          - Game engines
+        topics:
+          - game-engines
+        keywords:
+          - Game engines
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_debugging_profiling
+        slug: debugging-profiling
+        name: Debugging and profiling
+        status: auto
+        description: Explore Debugging and profiling software.
+        core:
+          - Debugging and profiling
+        topics:
+          - debugging-profiling
+        keywords:
+          - Debugging and profiling
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_documentation_tools
+        slug: documentation-tools
+        name: Documentation tools
+        status: auto
+        description: Explore Documentation tools software.
+        core:
+          - Documentation tools
+        topics:
+          - documentation-tools
+        keywords:
+          - Documentation tools
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_code_quality
+        slug: code-quality
+        name: Code quality, linters and formatters
+        status: auto
+        description: Explore Code quality, linters and formatters software.
+        core:
+          - Code quality, linters and formatters
+        topics:
+          - code-quality
+        keywords:
+          - Code quality, linters and formatters
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_web_apis
+        slug: web-apis
+        name: Web APIs
+        status: auto
+        description: Explore Web APIs software.
+        core:
+          - Web APIs
+        topics:
+          - web-apis
+        keywords:
+          - Web APIs
+        aliases: []
+        include: []
+        exclude: []
+        related: []
+      - id: cat_api_testing
+        slug: api-testing
+        name: API Testing
+        status: open
+        description: Send requests and test API responses.
+        core:
+          - HTTP requests
+          - Assertions
+          - Collections
+        topics:
+          - api-testing
+          - rest-client
+        keywords:
+          - api testing software
+          - open source api testing
+        aliases:
+          - REST client
+          - API client
+        include:
+          - test APIs
+        exclude:
+          - static documentation
+        related:
+          - cat_code_editors
+      - id: cat_code_editors
+        slug: code-editors
+        name: Code Editors
+        status: open
+        description: Read and edit source code.
+        core:
+          - Syntax highlighting
+          - Extensions
+          - Code completion
+        topics:
+          - code-editor
+          - text-editor
+        keywords:
+          - code editors software
+          - open source code editors
+        aliases:
+          - Text editor
+          - Source code editor
+        include:
+          - edit code
+        exclude:
+          - word processors
+        related:
+          - cat_api_testing
+  - id: cat_automation
+    slug: automation
+    name: Automation
+    status: open
+    description: Connect services and automate recurring work.
+    core:
+      - Triggers
+      - Actions
+      - Automation
+    topics:
+      - automation
+    keywords:
+      - automation software
+      - open source automation
+    aliases:
+      - Automation tools
+      - Process automation
+    include:
+      - automates tasks
+    exclude:
+      - manual reminders
+    related: []
+    children:
+      - id: cat_integration_platforms
+        slug: integration-platforms
+        name: Integration Platforms
+        status: open
+        description: Connect applications and move data across services.
+        core:
+          - Connectors
+          - Integrations
+          - API
+        topics:
+          - integration-platform
+          - ipaas
+        keywords:
+          - integration platforms software
+          - open source integration platforms
+        aliases:
+          - iPaaS
+          - App integration
+        include:
+          - connect apps
+        exclude:
+          - standalone databases
+        related:
+          - cat_workflow_automation
+      - id: cat_workflow_automation
+        slug: workflow-automation
+        name: Workflow Automation
+        status: open
+        description: Design, run and monitor multi-step workflows.
+        core:
+          - Workflow builder
+          - Triggers
+          - Actions
+          - Conditional logic
+        topics:
+          - workflow-automation
+          - workflow-engine
+        keywords:
+          - workflow automation software
+          - open source workflow automation
+        aliases:
+          - Workflow management
+          - Process automation
+          - Workflows
+        include:
+          - automated workflows
+          - multiple steps
+        exclude:
+          - basic reminders
+        related:
+          - cat_integration_platforms
+facet_mappings: {}

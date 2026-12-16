@@ -1,0 +1,102 @@
+name: Catalog validation
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: base
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          path: proposal
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --prefix "$RUNNER_TEMP/check" --ignore-scripts --no-audit --no-fund ajv@8.17.1 ajv-formats@3.0.1 yaml@2.9.1
+      - name: Verify schemas, categories, identities and product evidence
+        run: |
+          export BASE="$PWD/base" PROPOSAL="$PWD/proposal"
+          cd "$RUNNER_TEMP/check"
+          node <<'NODE'
+          const fs = require('node:fs')
+          const assert = require('node:assert/strict')
+          const YAML = require('yaml')
+          const Ajv = require('ajv/dist/2020')
+          const ajv = new Ajv({strict: false})
+          require('ajv-formats')(ajv)
+          function read(path) {
+            const stat = fs.lstatSync(path)
+            assert(stat.isFile() && stat.size <= (path.endsWith('categories.yaml') ? 2000000 : 65536), path)
+            const doc = YAML.parseDocument(fs.readFileSync(path, 'utf8'))
+            assert(!doc.errors.length && !doc.warnings.length, path)
+            return doc.toJS({maxAliasCount: 0})
+          }
+          function validate(root) {
+            const schemas = {}
+            for (const kind of ['product', 'vendor']) {
+              schemas[kind] = ajv.compile(JSON.parse(fs.readFileSync(root+'/schema/'+kind+'.schema.json','utf8')))
+            }
+            const ids = new Map(), slugs = new Set(), sites = new Set(), categories = new Set(), qids = new Set()
+            const unique = (set, key) => {
+              assert(key && !set.has(key), 'Duplicate or missing value: '+key)
+              set.add(key)
+            }
+            const taxonomy = read(root+'/categories.yaml')
+            function visit(nodes, top) {
+              for (const n of nodes) {
+                assert(/^cat_[a-z0-9_-]+$/.test(n.id) && !ids.has(n.id) && n.name, n.slug)
+                assert(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(n.slug), n.slug)
+                assert(top ? n.status==='open' : ['open','tag','auto'].includes(n.status), n.slug)
+                unique(categories,n.slug)
+                ids.set(n.id,n.slug)
+                visit(n.children || [], false)
+              }
+            }
+            visit(taxonomy.categories,true)
+            assert(categories.size > 0)
+            const paths = fs.readdirSync(root+'/products',{recursive:true,withFileTypes:true})
+            for (const entry of paths) {
+              if (entry.isDirectory()) continue
+              const path = require('node:path').join(entry.parentPath,entry.name)
+              const rel = require('node:path').relative(root,path).replaceAll('\\','/')
+              const match = /^products\/([a-z0-9])\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(?:vendor\.yaml|([a-z0-9]+(?:-[a-z0-9]+)*)\/(?:product\.yaml|readme\.md))$/.exec(rel)
+              assert(entry.isFile() && match && match[1]===match[2][0],rel)
+              if (entry.name==='readme.md') {
+                assert(fs.existsSync(entry.parentPath+'/product.yaml') && fs.statSync(path).size<=65536,rel)
+                continue
+              }
+              const kind = entry.name.split('.')[0]
+              const item = read(path)
+              const check = schemas[kind]
+              assert(check(item), rel+' '+ajv.errorsText(check.errors))
+              if (kind==='vendor') continue
+              const vendor = read(root+'/products/'+match[1]+'/'+match[2]+'/vendor.yaml')
+              unique(slugs,match[3])
+              assert(!ids.has(item.id),rel)
+              ids.set(item.id,match[3])
+              const site = new URL(item.website)
+              assert(site.protocol==='https:' && !site.username && !site.password,rel)
+              site.hash=''
+              for (const k of [...site.searchParams.keys()]) if (/^(utm_|fbclid|gclid|mc_)/i.test(k)) site.searchParams.delete(k)
+              site.searchParams.sort()
+              site.pathname=site.pathname.replace(/\/+$/,'') || '/'
+              unique(sites,site.href)
+              if(item.wikidata) unique(qids,item.wikidata)
+              assert(item.categories.every(c=>categories.has(c)) && new Set(item.categories).size===item.categories.length,rel)
+              const fields = new Set(item.sources.map(s=>s.field))
+              for(const field of ['name','website',...(vendor.name===item.name?[]:['vendorName'])]) assert(fields.has(field),rel+' missing '+field+' evidence')
+              for(const s of item.sources) assert(s.verified<=item.verified && /^https?:\/\//.test(s.url),rel)
+            }
+            console.log(categories.size+' categories, '+slugs.size+' products')
+            return ids
+          }
+          const current = validate(process.env.PROPOSAL)
+          if (process.env.BASE) for (const [id,slug] of validate(process.env.BASE)) assert.equal(current.get(id),slug,id)
+          NODE

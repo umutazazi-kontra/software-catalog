@@ -1,0 +1,31 @@
+name: Windmill
+description: Turn scripts into workflows, data pipelines and internal apps.
+website: https://www.windmill.dev/
+features:
+  - Scripts
+  - Data pipelines
+  - AI agents
+id: prod_e05c2ceb-e934-4066-836d-1f1cc6327532
+verified: 2026-12-14
+sources:
+  - field: description
+    url: https://www.windmill.dev/
+    verified: 2026-12-14
+  - field: features
+    url: https://www.windmill.dev/
+    verified: 2026-12-14
+  - field: logo
+    url: https://www.windmill.dev/
+    verified: 2026-12-14
+  - field: name
+    url: https://www.windmill.dev/
+    verified: 2026-12-14
+  - field: short
+    url: https://www.windmill.dev/
+    verified: 2026-12-14
+  - field: website
+    url: https://www.windmill.dev/
+    verified: 2026-12-14
+categories:
+  - workflow-automation
+legacy_logo: https://www.windmill.dev/img/favicon.ico

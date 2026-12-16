@@ -1,0 +1,26 @@
+name: n8n
+description: Build automated workflows that combine code and AI.
+website: https://n8n.io/
+features:
+  - Workflow automation
+  - AI workflows
+id: prod_a7e1b728-037f-4ada-9c23-ac8363c9d9db
+verified: 2026-12-14
+sources:
+  - field: description
+    url: https://n8n.io/
+    verified: 2026-12-14
+  - field: features
+    url: https://n8n.io/
+    verified: 2026-12-14
+  - field: name
+    url: https://n8n.io/
+    verified: 2026-12-14
+  - field: short
+    url: https://n8n.io/
+    verified: 2026-12-14
+  - field: website
+    url: https://n8n.io/
+    verified: 2026-12-14
+categories:
+  - workflow-automation

@@ -1,0 +1,32 @@
+name: Zapier
+description: Run automated workflows across connected apps.
+website: https://zapier.com/
+features:
+  - App integrations
+  - AI agents
+  - Developer SDK
+id: prod_8771a007-69c4-4ad5-a31f-711db18f4591
+verified: 2026-12-14
+sources:
+  - field: description
+    url: https://zapier.com/
+    verified: 2026-12-14
+  - field: features
+    url: https://zapier.com/
+    verified: 2026-12-14
+  - field: logo
+    url: https://zapier.com/
+    verified: 2026-12-14
+  - field: name
+    url: https://zapier.com/
+    verified: 2026-12-14
+  - field: short
+    url: https://zapier.com/
+    verified: 2026-12-14
+  - field: website
+    url: https://zapier.com/
+    verified: 2026-12-14
+categories:
+  - integration-platforms
+  - workflow-automation
+legacy_logo: https://zapier.com/favicon.ico

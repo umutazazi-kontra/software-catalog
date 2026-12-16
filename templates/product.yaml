@@ -1,0 +1,28 @@
+name: Example Tool
+description: A text editor for developers.
+website: https://example.org/
+features:
+  - Syntax highlighting
+id: prod_example-tool
+verified: 2026-01-01
+sources:
+  - field: vendorName
+    url: https://example.org/
+    verified: 2026-01-01
+  - field: name
+    url: https://example.org/
+    verified: 2026-01-01
+  - field: website
+    url: https://example.org/
+    verified: 2026-01-01
+  - field: short
+    url: https://example.org/
+    verified: 2026-01-01
+  - field: description
+    url: https://example.org/
+    verified: 2026-01-01
+  - field: features
+    url: https://example.org/
+    verified: 2026-01-01
+categories:
+  - code-editors

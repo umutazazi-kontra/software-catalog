@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^prod_[a-z0-9_-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3000,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    },
+    "categories": {
+      "minItems": 1,
+      "maxItems": 3,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "verified": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+    },
+    "sources": {
+      "minItems": 1,
+      "maxItems": 100,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 3000,
+            "pattern": "^[^\\r\\n]+$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "verified": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          }
+        },
+        "required": [
+          "field",
+          "url",
+          "verified"
+        ]
+      }
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "source_code": {
+      "type": "string",
+      "format": "uri"
+    },
+    "legacy_logo": {
+      "type": "string",
+      "format": "uri"
+    },
+    "features": {
+      "default": [],
+      "maxItems": 100,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 3000,
+        "pattern": "^[^\\r\\n]+$"
+      }
+    },
+    "deployment": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Cloud",
+          "Self-hosted",
+          "On-premises"
+        ]
+      }
+    },
+    "platforms": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Web",
+          "Desktop",
+          "Windows",
+          "macOS",
+          "Linux",
+          "Mobile",
+          "iOS",
+          "Android",
+          "Browser extension",
+          "CLI",
+          "Library",
+          "Plugin"
+        ]
+      }
+    },
+    "audience": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Consumer",
+          "Business",
+          "Developer"
+        ]
+      }
+    },
+    "license": {
+      "default": [],
+      "maxItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Open-source",
+          "Proprietary",
+          "Source-available"
+        ]
+      }
+    },
+    "pricing": {
+      "default": [],
+      "maxItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Free",
+          "Free trial",
+          "Paid",
+          "Freemium",
+          "Subscription pricing",
+          "One-time purchase"
+        ]
+      }
+    },
+    "amount": {
+      "default": "Unknown",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3000,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "currency": {
+      "default": "Unknown",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3000,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "period": {
+      "default": "Unknown",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3000,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "free": {
+      "default": "Unknown",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3000,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "qualifiers": {
+      "default": "Unknown",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3000,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "wikidata": {
+      "type": "string",
+      "pattern": "^Q[1-9]\\d*$"
+    },
+    "spdx": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3000,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "logo": {
+      "type": "string",
+      "pattern": "^(logos|screenshots)\\/[a-z0-9-]+\\/[a-z0-9-]+\\/[a-f0-9]{12}\\.(png|jpg|webp)$"
+    },
+    "screenshots": {
+      "default": [],
+      "maxItems": 5,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(logos|screenshots)\\/[a-z0-9-]+\\/[a-z0-9-]+\\/[a-f0-9]{12}\\.(png|jpg|webp)$"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "website",
+    "categories",
+    "verified",
+    "sources"
+  ],
+  "additionalProperties": false
+}

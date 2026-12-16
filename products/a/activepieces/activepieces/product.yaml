@@ -1,0 +1,31 @@
+name: Activepieces
+description: Organize flows, AI agents and tables in a shared workspace.
+website: https://www.activepieces.com/
+features:
+  - Flows
+  - AI agents
+  - Tables
+id: prod_faa08145-3ad2-4879-b55b-60f54e73c1b8
+verified: 2026-12-14
+sources:
+  - field: description
+    url: https://www.activepieces.com/
+    verified: 2026-12-14
+  - field: features
+    url: https://www.activepieces.com/
+    verified: 2026-12-14
+  - field: logo
+    url: https://www.activepieces.com/
+    verified: 2026-12-14
+  - field: name
+    url: https://www.activepieces.com/
+    verified: 2026-12-14
+  - field: short
+    url: https://www.activepieces.com/
+    verified: 2026-12-14
+  - field: website
+    url: https://www.activepieces.com/
+    verified: 2026-12-14
+categories:
+  - workflow-automation
+legacy_logo: https://www.activepieces.com/favicon.ico
