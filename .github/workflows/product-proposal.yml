@@ -1,0 +1,38 @@
+name: Product proposal
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Open product issue number
+        required: true
+        type: number
+permissions:
+  contents: write
+  issues: read
+  pull-requests: write
+concurrency:
+  group: product-issue-${{ github.event.issue.number || inputs.issue }}
+  cancel-in-progress: false
+jobs:
+  propose:
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, '[Product]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --prefix "$RUNNER_TEMP/deps" --ignore-scripts --no-audit --no-fund yaml@2.9.1
+      - uses: actions/github-script@v8
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue }}
+        with:
+          script: |
+            const yaml = require(process.env.RUNNER_TEMP + '/deps/node_modules/yaml')
+            const propose = require('./.github/scripts/product-proposal.cjs')
+            await propose(github.rest, context.repo, context.sha, Number(process.env.ISSUE_NUMBER), yaml)
