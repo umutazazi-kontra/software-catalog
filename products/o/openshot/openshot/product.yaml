@@ -18,3 +18,15 @@ sources:
   - field: short
     url: https://www.openshot.org/
     verified: 2026-12-17
+  - field: license
+    url: https://www.openshot.org/
+    verified: 2026-12-17
+  - field: platforms
+    url: https://www.openshot.org/
+    verified: 2026-12-17
+license:
+  - Open-source
+platforms:
+  - Linux
+  - macOS
+  - Windows
