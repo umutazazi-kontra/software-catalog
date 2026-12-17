@@ -1,0 +1,20 @@
+id: prod_issue_5
+name: OpenShot Video Editor
+website: https://www.openshot.org/
+description: OpenShot is a free, open-source video editor for Linux, macOS and Windows.
+categories:
+  - video-editing
+verified: 2026-12-17
+sources:
+  - field: vendorName
+    url: https://www.openshot.org/
+    verified: 2026-12-17
+  - field: name
+    url: https://www.openshot.org/
+    verified: 2026-12-17
+  - field: website
+    url: https://www.openshot.org/
+    verified: 2026-12-17
+  - field: short
+    url: https://www.openshot.org/
+    verified: 2026-12-17
