@@ -1,0 +1,24 @@
+wikidata: Q141762851
+categories:
+  - project-management
+name: Planner.day
+description: web-based project management software
+website: https://planner.day/
+id: prod_80127a79-8658-4d55-8ab4-cc61a2da01cd
+verified: 2026-12-17
+sources:
+  - field: description
+    url: https://www.wikidata.org/wiki/Q141762851
+    verified: 2026-12-17
+  - field: name
+    url: https://www.wikidata.org/wiki/Q141762851
+    verified: 2026-12-17
+  - field: short
+    url: https://www.wikidata.org/wiki/Q141762851
+    verified: 2026-12-17
+  - field: website
+    url: https://www.wikidata.org/wiki/Q141762851
+    verified: 2026-12-17
+  - field: wikidata
+    url: https://www.wikidata.org/wiki/Q141762851
+    verified: 2026-12-17
