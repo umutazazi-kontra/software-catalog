@@ -16,5 +16,10 @@ sources:
   - field: vendorName
     url: https://keepassxc.org/
     verified: 2026-12-16
+  - field: license
+    url: https://keepassxc.org/
+    verified: 2026-12-16
 categories:
   - password-managers
+license:
+  - Open-source
