@@ -1,0 +1,29 @@
+wikidata: Q139847332
+categories:
+  - project-management
+name: Plaky
+description: Project and task management software application published by CAKE.com
+website: https://plaky.com/
+platforms:
+  - Android
+id: prod_f4ba7fb8-321c-44d0-91c6-3e2d4458cc98
+verified: 2026-12-17
+sources:
+  - field: description
+    url: https://www.wikidata.org/wiki/Q139847332
+    verified: 2026-12-17
+  - field: name
+    url: https://www.wikidata.org/wiki/Q139847332
+    verified: 2026-12-17
+  - field: platforms
+    url: https://www.wikidata.org/wiki/Q139847332
+    verified: 2026-12-17
+  - field: short
+    url: https://www.wikidata.org/wiki/Q139847332
+    verified: 2026-12-17
+  - field: website
+    url: https://www.wikidata.org/wiki/Q139847332
+    verified: 2026-12-17
+  - field: wikidata
+    url: https://www.wikidata.org/wiki/Q139847332
+    verified: 2026-12-17
