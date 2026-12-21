@@ -1,0 +1,48 @@
+categories:
+  - attack-surface-management
+name: Vulmon Recon
+description: External attack surface management that maps your domains, IPs, ports, websites and certificates — and flags the CVEs, misconfigurations and expiring certs attackers find first.
+website: https://recon.vulmon.com/
+features:
+  - Seeds
+  - Six inventory lists
+  - Evidence on every record
+  - Certificate Transparency
+  - AWS, Azure, GCP and Cloudflare
+  - Public buckets and exposed resources
+  - Shadow cloud signals
+  - Scope pending
+  - Decision aids
+  - Asset review
+  - Only what is in scope counts
+  - CVE matching
+  - KEV and EPSS
+  - Vulnerable technologies
+  - Misconfiguration checks
+platforms:
+  - Web
+id: prod_d50b83c9-c638-48a7-ac6b-ae2a92387d1c
+verified: 2026-12-21
+sources:
+  - field: description
+    url: https://recon.vulmon.com/
+    verified: 2026-12-21
+  - field: features
+    url: https://recon.vulmon.com/features
+    verified: 2026-12-21
+  - field: logo
+    url: https://recon.vulmon.com/
+    verified: 2026-12-21
+  - field: name
+    url: https://recon.vulmon.com/
+    verified: 2026-12-21
+  - field: platforms
+    url: https://recon.vulmon.com/features
+    verified: 2026-12-21
+  - field: short
+    url: https://recon.vulmon.com/
+    verified: 2026-12-21
+  - field: website
+    url: https://recon.vulmon.com/
+    verified: 2026-12-21
+legacy_logo: https://recon.vulmon.com/favicon/favicon.ico
